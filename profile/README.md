@@ -1,23 +1,35 @@
 # YvorAIO
 
-**Windows desktop app for restock monitoring, account generation, and automated checkout on retail collectibles.**
+**Native all-in-one (AIO) retail automation desktop software for Windows (x64) and macOS (Apple Silicon), paired with an official Apple App Store iOS companion.**
 
-YvorAIO is a Windows-native automation application supporting **Amazon**, **Disney Store**, **Funko**, and **Fnac**. Currently in private beta.
+Built with a native **Rust + Tauri 2** core, YvorAIO combines real-time restock monitoring (**61 retailers**), automated account generation (**49 retailers**, **28** with automatic IMAP email OTP), visual **Smart Actions** pipelines, end-to-end **3-D Secure** handling (**32 verified modules** + native Wise 3DS Auto-Solver) and automated direct HTTP checkout (**50 retailers**) across **75 retail, TCG, console, sneaker, collectible and ticketing modules** plus unlimited custom Shopify stores.
 
-## Links
+## Official Links
 
-- 🌐 **Website:** https://yvoraio.com
-- 📧 **Beta access:** https://yvoraio.com/signup
-- 🐦 **Twitter / X:** [@yvoraio](https://twitter.com/yvoraio)
+- **Website:** https://yvoraio.com/ (EN) | https://yvoraio.com/fr/ (FR) | https://yvoraio.com/de/ (DE)
+- **Supported Retailers (75):** https://yvoraio.com/sites/
+- **Public Technical Documentation:** https://docs.yvoraio.com/
+- **Official iOS Companion App (App Store):** https://apps.apple.com/app/yvoraio/id6840320209
+- **Pricing (€34.99/mo, €0 setup):** https://yvoraio.com/pricing/
+- **Open Waitlist:** https://yvoraio.com/waitlist/
+- **Free Drop Tools:** https://yvoraio.com/tools/
+- **X / Twitter:** https://x.com/yvoraio
+- **Product Hunt:** https://www.producthunt.com/products/yvoraio
+- **Discord Community:** https://discord.gg/gFPXg9KUfD
 
-## Features
+## Core Capabilities
 
-- Real-time restock monitoring with sub-second Discord webhook alerts
-- Multi-site account generator with integrated OTP, captcha solving, and proxy rotation
-- Automated checkout flow on supported retailers
-- Native Windows installer with automatic updates
-- Cloudflare-resilient HTTP requests via modern TLS fingerprinting
+- **75 Built-in Modules + Unlimited Custom Shopify:** Amazon (22 regions, 9 modes), PlayStation Direct (4 modes incl. Hot & Save Card), MediaMarkt (7 EU countries, Guest & Preload), Panini (19 regional stores, guest checkout), Fnac, Micromania, Cultura, Auchan, E.Leclerc, Zalando (6 modes), Nike SNKRS (4 modes), EQL, Supreme EU (5 modes), Topps, Mattel Creations, Rockstar Games (7 regions), Ticketmaster, Stade de France, Monnaie de Paris, IPZS, e-monetas and more. *(Premium Bandai is currently in Maintenance.)*
+- **Native Cross-Platform Desktop:** Signed and notarized **macOS 13.0+ Apple Silicon (M1-M4)** DMG installer and native **Windows 10/11 (x64)** client with 1-click encrypted `Backup Now` migration and automatic updates.
+- **Official iOS Companion App:** Remote Start/Stop task control, QuickTasks, live checkout history, release calendar (`.ics`) and Time Sensitive **3-D Secure** push alerts on iPhone (iOS 17.0+).
+- **Smart Actions Visual Automation:** 11 triggers, 19 AND/OR filter operators, reusable Value Groups, 33 chained actions, Bind Output dataflow and JSON Import/Export.
+- **Transparent Pricing (€0 Setup Fee):** €34.99/month (cancel anytime), €189.99 / 6 months (€31.67/mo), or €349.99 / 12 months (€29.17/mo), VAT included, with every retailer, update and the iOS companion included.
 
-## Status
+## Machine-Readable Discovery
 
-Currently in **private beta** — invite only. Apply at [yvoraio.com/signup](https://yvoraio.com/signup).
+- `llms.txt`: https://yvoraio.com/llms.txt (mirrored in [`yvoraio/llms-txt`](https://github.com/yvoraio/llms-txt))
+- `llms-full.txt`: https://yvoraio.com/llms-full.txt
+- Docs `llms.txt`: https://docs.yvoraio.com/llms.txt
+- Pricing JSON / Markdown: https://yvoraio.com/pricing.json | https://yvoraio.com/pricing.md
+- Public Drops JSON: https://yvoraio.com/drops.json
+- Open Knowledge Format index: https://yvoraio.com/okf/index.json
