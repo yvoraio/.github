@@ -2,24 +2,25 @@
 
 **Native all-in-one (AIO) retail automation desktop software for Windows (x64) and macOS (Apple Silicon), paired with an official Apple App Store iOS companion.**
 
-Built with a native **Rust + Tauri 2** core, YvorAIO combines real-time restock monitoring (**61 retailers**), automated account generation (**49 retailers**, **28** with automatic IMAP email OTP), visual **Smart Actions** pipelines, end-to-end **3-D Secure** handling (**32 verified modules** + native Wise 3DS Auto-Solver) and automated direct HTTP checkout (**50 retailers**) across **75 retail, TCG, console, sneaker, collectible and ticketing modules** plus unlimited custom Shopify stores.
+Built with a native **Rust + Tauri 2** core, YvorAIO combines real-time restock monitoring (**103 retailers**), automated account generation (**57 retailers**, **32** with automatic IMAP email OTP), visual **Smart Actions** pipelines, end-to-end **3-D Secure** handling (**75 verified modules** + native Wise 3DS Auto-Solver) and automated direct HTTP checkout (**92 retailers**) across **119 retail, TCG, console, sneaker, streetwear, collectible and ticketing modules** plus unlimited custom Shopify stores.
 
 ## Official Links
 
 - **Website:** https://yvoraio.com/ (EN) | https://yvoraio.com/fr/ (FR) | https://yvoraio.com/de/ (DE)
-- **Supported Retailers (75):** https://yvoraio.com/sites/
-- **Public Technical Documentation:** https://docs.yvoraio.com/
+- **Supported Retailers (119):** https://yvoraio.com/sites/
+- **Public Technical Documentation:** https://docs.yvoraio.com/ (EN / FR / DE)
 - **Official iOS Companion App (App Store):** https://apps.apple.com/app/yvoraio/id6840320209
 - **Pricing (€34.99/mo, €0 setup):** https://yvoraio.com/pricing/
 - **Open Waitlist:** https://yvoraio.com/waitlist/
 - **Free Drop Tools:** https://yvoraio.com/tools/
+- **Public Drop Recap:** https://yvoraio.com/recap/
 - **X / Twitter:** https://x.com/yvoraio
 - **Product Hunt:** https://www.producthunt.com/products/yvoraio
 - **Discord Community:** https://discord.gg/gFPXg9KUfD
 
 ## Core Capabilities
 
-- **75 Built-in Modules + Unlimited Custom Shopify:** Amazon (22 regions, 9 modes), PlayStation Direct (4 modes incl. Hot & Save Card), MediaMarkt (7 EU countries, Guest & Preload), Panini (19 regional stores, guest checkout), Fnac, Micromania, Cultura, Auchan, E.Leclerc, Zalando (6 modes), Nike SNKRS (4 modes), EQL, Supreme EU (5 modes), Topps, Mattel Creations, Rockstar Games (7 regions), Ticketmaster, Stade de France, Monnaie de Paris, IPZS, e-monetas and more. *(Premium Bandai is currently in Maintenance.)*
+- **119 Built-in Modules + Unlimited Custom Shopify:** Amazon (22 regions, 9 modes), PlayStation Direct (4 modes incl. Hot & Save Card), MediaMarkt (7 EU countries, Guest & Preload), Panini (19 regional stores, guest checkout), Gymshark (14 stores), Fnac, Micromania, Cultura, Auchan, E.Leclerc, Brack.ch, Bol, Zalando (6 modes), Nike SNKRS (4 modes), EQL, Supreme EU (5 modes), Palace, Corteiz, Stussy, Kith, Courir, Pop Mart, Secret Lair, Sideshow, Topps, Mattel Creations, Rockstar Games (7 regions), Ticketmaster, Stade de France, Monnaie de Paris, IPZS, e-monetas and more. *(Premium Bandai is currently in Maintenance.)*
 - **Native Cross-Platform Desktop:** Signed and notarized **macOS 13.0+ Apple Silicon (M1-M4)** DMG installer and native **Windows 10/11 (x64)** client with 1-click encrypted `Backup Now` migration and automatic updates.
 - **Official iOS Companion App:** Remote Start/Stop task control, QuickTasks, live checkout history, release calendar (`.ics`) and Time Sensitive **3-D Secure** push alerts on iPhone (iOS 17.0+).
 - **Smart Actions Visual Automation:** 11 triggers, 19 AND/OR filter operators, reusable Value Groups, 33 chained actions, Bind Output dataflow and JSON Import/Export.
